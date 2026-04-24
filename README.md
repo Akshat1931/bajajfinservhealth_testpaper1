@@ -64,6 +64,12 @@ If an array forms a perfect closed loop (`X->Y`, `Y->Z`, `Z->X`), the mathematic
 - **Backend API URL:** https://bajajfinservhealth-testpaper1.vercel.app
 
 ## App Screenshots
+
+### 1. Dashboard & Performance Overview
 ![Input Validation & UI](ui_screenshot_1.png)
+
+### 2. Complex Graph & Edge Case Handling
 ![Complex Hierarchy Visualization](ui_screenshot_2.png)
-*(Visual representation of hierarchical trees, cycle detection, and performance metrics)*
+
+---
+*Note: The images above demonstrate the hierarchical tree rendering, cycle detection badges, and performance metrics calculated by the production API.*
