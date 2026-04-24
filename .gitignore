@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+SRM_Paper.pdf
+SRM_Paper_text.txt
+SRM_content.txt

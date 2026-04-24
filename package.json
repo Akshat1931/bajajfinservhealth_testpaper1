@@ -1,0 +1,22 @@
+{
+  "name": "srm-bfhl-fullstack",
+  "version": "1.0.0",
+  "description": "SRM Full Stack Engineering Challenge — Hierarchy Analyzer (API + Frontend)",
+  "scripts": {
+    "start:server": "cd server && node index.js",
+    "start:client": "cd client && npm run dev",
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "build:client": "cd client && npm run build",
+    "dev": "concurrently \"npm run start:server\" \"npm run start:client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/srm-bfhl-challenge"
+  },
+  "keywords": ["srm", "bfhl", "full-stack", "nodejs", "react", "hierarchy"],
+  "author": "SRM Student",
+  "license": "MIT"
+}
