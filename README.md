@@ -65,4 +65,5 @@ If an array forms a perfect closed loop (`X->Y`, `Y->Z`, `Z->X`), the mathematic
 
 ## App Screenshots
 ![Input Validation & UI](ui_screenshot_1.png)
-*(Drop your UI screenshots here to show the evaluator the graph rendering!)*
+![Complex Hierarchy Visualization](ui_screenshot_2.png)
+*(Visual representation of hierarchical trees, cycle detection, and performance metrics)*
