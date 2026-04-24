@@ -60,8 +60,8 @@ If an array forms a perfect closed loop (`X->Y`, `Y->Z`, `Z->X`), the mathematic
 ---
 
 ## Live Deployment Links
-- **Frontend URL:** `[Insert your Vercel URL here]`
-- **Backend API URL:** `[Insert your Render URL here]`
+- **Frontend URL:** https://bajajfinservhealth-testpaper1-plvr.vercel.app
+- **Backend API URL:** https://bajajfinservhealth-testpaper1.vercel.app
 
 ## App Screenshots
 ![Input Validation & UI](ui_screenshot_1.png)
